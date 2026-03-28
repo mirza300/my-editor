@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where node)",
+      "Bash(where npm)",
+      "Bash(npx vite build)",
+      "Bash(timeout 8 npm run dev)",
+      "Bash(npm run:*)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(npm list:*)",
+      "Bash(npm install:*)",
+      "Bash(netstat -ano)",
+      "Bash(findstr :5173)",
+      "Bash(curl -s http://localhost:3001/api/health)",
+      "Bash(python -m json.tool)"
+    ]
+  }
+}
