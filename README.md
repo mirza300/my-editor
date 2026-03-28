@@ -1,16 +1,55 @@
-# React + Vite
+# my-editor
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A browser-based Word document editor built with React and Vite.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Import `.docx` files and view them in the browser
+- Edit document content in a rich text interface
+- Export edited content back to `.docx` format
+- Backend server for file upload and storage
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React 19, Vite
+- **Document parsing:** mammoth (docx → HTML)
+- **Document export:** docx, html-docx-js
+- **Backend:** Node.js server with SQLite
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the frontend
+
+```bash
+npm run dev
+```
+
+### Run the backend
+
+```bash
+cd server
+npm install
+node server.js
+```
+
+## Project Structure
+
+```
+my-editor/
+├── src/
+│   ├── App.jsx                  # Root component
+│   ├── WordDocumentEditor.jsx   # Core editor component
+│   ├── App.css
+│   └── index.css
+├── server/
+│   ├── server.js                # Express backend
+│   └── data/                   # SQLite database
+├── index.html
+└── vite.config.js
+```
